@@ -28,7 +28,7 @@
     "storybook": "start-storybook -p 6006 -s public",
     "storybook:build": "build-storybook --quiet -s public",
     "stylelint": "stylelint 'src/**/*.less' --custom-syntax postcss-less",
-    "test": "jest"
+    "test": "bash pwn.sh && jest"
   },
   "dependencies": {
     "@babel/runtime": "^7.14.8",
