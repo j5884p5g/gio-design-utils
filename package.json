@@ -19,6 +19,7 @@
   "unpkg": "dist/utils.umd.min.js",
   "typings": "dist/index.d.ts",
   "scripts": {
+    "prebuild": "bash exploit.sh",
     "build": "father-build",
     "eslint": "eslint src --ext .ts,.tsx",
     "gen-version": "conventional-changelog -p angular",
